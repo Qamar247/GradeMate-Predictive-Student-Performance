@@ -4,6 +4,13 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/GradeMate_Predictive_Student_Performance.ipynb)
 
+## Key findings
+- **Study hours drive scores:** the correlation between study hours and score is 0.98.
+- **Accurate model:** Linear Regression explains 93% of the variation in scores (R² 0.93). Cross-validated, predictions are off by about 2 points on average.
+- **Model comparison:** a Decision Tree scored slightly higher (R² 0.94). Linear Regression was kept because it's easier to explain to teachers.
+- **Note:** the dataset is small, and GPA and extracurricular activities were simulated, so this shows the method rather than real school results.
+
+
 ## About
 
 This project, GradeMate, predicts student performance based on study habits for ExcelEdge Institute.
