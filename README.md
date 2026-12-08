@@ -1,6 +1,6 @@
 # **GradeMate-Predictive-Student-Performance: Optimizing study habits for academic success**
 
-![Banner Image](https://github.com/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/GradeMate%20banner.jpg)
+![Banner Image](GradeMate%20banner.jpg)
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/GradeMate_Predictive_Student_Performance.ipynb)
 
@@ -45,15 +45,15 @@ A challenge was the limited initial dataset, requiring data generation to incorp
 <br>
 
 ## Project Images
-![Graph 1](https://github.com/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/Pair%20plot%20-%20Features.png) 
+![Graph 1](Pair%20plot%20-%20Features.png) 
 <br>
 <br>
 <br>
-![Graph 2](https://github.com/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/Previous%20GPA%20v%3As%20Student%20score.png)
+![Graph 2](Previous%20GPA%20vs%20Student%20score.png)
 <br>
 <br>
 <br>
-![Graph 3](https://github.com/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/Study%20hours%20v%3As%20Student%20score.png)
+![Graph 3](Study%20hours%20vs%20Student%20score.png)
 <br>
 <br>
 <br>
@@ -74,3 +74,13 @@ A challenge was the limited initial dataset, requiring data generation to incorp
 [View Dataset](https://github.com/Qamar247/GradeMate-Predictive-Student-Performance/blob/main/Study_hours_score_prediction.csv)
 
 <br>
+
+## How to run
+- **Fastest:** click the **Open in Colab** badge above, then *Runtime → Run all*. No setup needed.
+- **Locally:**
+  ```bash
+  git clone https://github.com/Qamar247/GradeMate-Predictive-Student-Performance.git
+  cd GradeMate-Predictive-Student-Performance
+  pip install -r requirements.txt
+  jupyter notebook "GradeMate_Predictive_Student_Performance.ipynb"
+  ```
